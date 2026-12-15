@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T06:36:08.715493+00:00",
-  "lastUpdated": "2026-12-11T08:00:00-08:00",
+  "generatedAt": "2026-12-15T12:53:29.303944+00:00",
+  "lastUpdated": "2026-12-14T08:00:00-08:00",
   "source": {
     "name": "Santa Barbara County Rainfall and Reservoir Summary",
     "url": "https://files.countyofsb.org/pwd/hydrology/Rainfall%20Reports/rainfallreport.pdf",
-    "reportDate": "2026-12-11",
+    "reportDate": "2026-12-14",
     "waterYear": 2027
   },
   "reservoir": {
     "name": "Cachuma Reservoir",
     "current": {
       "capacityPercent": 82.7,
-      "storageAF": 159523,
-      "elevationFT": 741.64
+      "storageAF": 159604,
+      "elevationFT": 741.61
     },
     "changeSinceMonthStart": {
       "baselineDate": "2026-12-01",
       "capacityPercent": -0.1,
-      "storageAF": -218,
-      "elevationFT": -0.02
+      "storageAF": -137,
+      "elevationFT": -0.05
     },
     "changeSinceWaterYearStart": {
       "baselineDate": "2026-09-01",
       "capacityPercent": -5.3,
-      "storageAF": -10314,
-      "elevationFT": -3.63
+      "storageAF": -10233,
+      "elevationFT": -3.66
     }
   },
   "rainfall": {
